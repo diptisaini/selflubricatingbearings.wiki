@@ -1,0 +1,1 @@
+![selflubricatingbearingsforbridge](https://www.seimitsu.in/images/blogs/Self-lubricating%20spherical%20bearings%20securing%20smooth%20slewing%20and%20safety%20of%20a%20large%20floating%20bridge.jpg)Welcome to the selflubricatingbearings wiki!
